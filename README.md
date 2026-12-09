@@ -48,7 +48,9 @@ Na **Hyviral**, desenvolvi interfaces em React e APIs em NestJS com PostgreSQL, 
 
 ### 📊 Estatísticas
 
-<p align="left">
-  <img alt="Estatísticas do GitHub de Luigi Ribeiro" height="165" src="https://github-stats-extended.vercel.app/api?username=LuigiRFerreira&amp;show_icons=true&amp;theme=tokyonight&amp;locale=pt-br" />
-  <img alt="Linguagens dos repositórios públicos" height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LuigiRFerreira&amp;theme=tokyonight&amp;layout=compact&amp;locale=pt-br" />
-</p>
+<table>
+  <tr>
+    <td valign="top"><img alt="Estatísticas do GitHub de Luigi Ribeiro" src="https://github-stats-extended.vercel.app/api?username=LuigiRFerreira&amp;show_icons=true&amp;theme=tokyonight&amp;locale=pt-br" /></td>
+    <td valign="top"><img alt="Linguagens dos repositórios públicos" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LuigiRFerreira&amp;theme=tokyonight&amp;layout=compact&amp;locale=pt-br" /></td>
+  </tr>
+</table>
